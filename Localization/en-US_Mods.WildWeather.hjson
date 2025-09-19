@@ -1,0 +1,6 @@
+WeatherEvents: {
+	Tornado: {
+		EndAnnouncement: Mods.WildWeather.WeatherEvents.Tornado.EndAnnouncement
+		BeginAnnouncement: Mods.WildWeather.WeatherEvents.Tornado.BeginAnnouncement
+	}
+}
